@@ -330,3 +330,8 @@ These guidelines apply to every script under `scripts/` (install/start/stop/rest
 ---
 
 Following these guidelines keeps the codebase maintainable and consistent. When in doubt, mirror existing patterns in similar files. If you need to deviate, explain why in a comment and update this file.
+
+
+## Shared Engineering Standard (adopted 2026-12-21)
+
+Read and follow [docs/ENGINEERING-STANDARD.md](docs/ENGINEERING-STANDARD.md). It supplements this repository's existing rules; do not remove or weaken repository-specific instructions. Inspect branch/worktree and project docs before changes; reason through assumptions; prefer the simplest complete solution; make surgical edits; preserve architecture and contracts; protect secrets/data; define verifiable acceptance criteria; run and report actual regression checks; and do not merge, deploy, enable automatic Vercel deployments, or mutate production without explicit authorization. Keep CI milestone-driven and within the shared US$12 spend ceiling. Prefer free/local/open-source tools and obtain approval before introducing paid services.
